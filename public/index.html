@@ -1,0 +1,23 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="style.css">
+    <title>Monitor de impressoras</title>
+</head>
+<body>
+    <div class="card">
+        <h1>Gerenciador de impressoras</h1>
+        <input type="text" id="ipInput" placeholder="Ex: 192.0.168.10">
+        <button onclick="buscarDados()">Consulta Rápido</button>
+        <button id="btn1" onclick="fazervarredura()">Varrer OIDS</button>
+        <div id="resultado">
+
+
+        </div>
+        <div id="listaoids" ></div>
+    </div>
+   <script src="script.js"></script>
+</body>
+</html>
